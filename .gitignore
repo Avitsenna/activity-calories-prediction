@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+logs/
+artifacts/
+
+*.log
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+.env
+.DS_Store
